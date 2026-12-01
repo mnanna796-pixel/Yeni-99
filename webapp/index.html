@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xmarket Mini App</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>🛍 Xmarket</h1>
+        <p>Balans: <span id="balance">Yüklənir...</span> Coin</p>
+    </div>
+    
+    <div class="categories">
+        <button onclick="loadProducts('smm')">📱 SMM Panelləri</button>
+        <button onclick="loadProducts('game')">🎮 Oyun Hesabları</button>
+        <button onclick="loadProducts('number')">📞 Sanal Nömrələr</button>
+    </div>
+
+    <div class="products" id="product-list">
+        <!-- Məhsullar bura gələcək -->
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
